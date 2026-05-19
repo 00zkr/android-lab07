@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="118dp"
+    android:layout_marginBottom="10dp"
+    android:background="@drawable/star_card"
+    android:padding="10dp">
+
+    <TextView
+        android:id="@+id/tvId"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:visibility="gone" />
+
+    <ImageView
+        android:id="@+id/imgStar"
+        android:layout_width="86dp"
+        android:layout_height="86dp"
+        android:layout_centerVertical="true"
+        android:contentDescription="Star portrait"
+        android:scaleType="centerInside" />
+
+    <TextView
+        android:id="@+id/tvName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="14dp"
+        android:layout_toEndOf="@id/imgStar"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:textColor="#184B4F"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <RatingBar
+        android:id="@+id/rating"
+        style="?android:attr/ratingBarStyleSmall"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/tvName"
+        android:layout_marginStart="14dp"
+        android:layout_marginTop="8dp"
+        android:layout_toEndOf="@id/imgStar"
+        android:isIndicator="true"
+        android:numStars="5"
+        android:stepSize="0.1" />
+
+    <TextView
+        android:id="@+id/tvRatingLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/rating"
+        android:layout_marginStart="14dp"
+        android:layout_marginTop="5dp"
+        android:layout_toEndOf="@id/imgStar"
+        android:textColor="#516568"
+        android:textSize="13sp" />
+</RelativeLayout>
