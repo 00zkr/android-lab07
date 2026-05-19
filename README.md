@@ -3,8 +3,8 @@
 A compact Android gallery for browsing famous actors and actresses, filtering by name, sharing the app, and updating ratings from a small popup.
 
 <p>
-  <img width="300" alt="Stars list screen" src="docs/screenshots/stars-list.png" />
-  <img width="300" alt="Filtered stars screen" src="docs/screenshots/stars-filter.png" />
+<img width="300" alt="stars-list" src="https://github.com/user-attachments/assets/d9528406-7fba-478d-a768-03f93c054edc" />
+<img width="300" alt="stars-filter" src="https://github.com/user-attachments/assets/d1e6187e-fbca-4bcf-97c9-8f97533da06c" />
 </p>
 
 ## Overview
